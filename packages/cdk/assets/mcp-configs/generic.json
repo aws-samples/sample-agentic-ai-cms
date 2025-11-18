@@ -1,0 +1,32 @@
+{
+  "_comment": "MCP Server Configuration - Optimized for performance",
+  "_metadata_info": {
+    "description": "Each server can include a 'metadata' object with 'category' and 'description' fields",
+    "category_examples": [
+      "AWS",
+      "AI/ML",
+      "Utility",
+      "Search",
+      "Development",
+      "Other"
+    ],
+    "type_info": {
+      "stdio": "Standard MCP server using stdio communication (default)",
+      "remote": "Remote MCP server using HTTP/WebSocket for streamable_http support"
+    }
+  },
+  "mcpServers": {
+    "tavily-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.tavily.com/mcp/?tavilyApiKey=<api-key>"
+      ],
+      "metadata": {
+        "category": "Search",
+        "description": "Web search and research capabilities powered by Tavily (remote)"
+      }
+    }
+  }
+}

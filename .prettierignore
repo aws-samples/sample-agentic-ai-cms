@@ -1,0 +1,7 @@
+**/*.txt
+**/node_modules
+**/dist
+**/build
+**/.venv
+
+cdk.out

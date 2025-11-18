@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/9.5/phpunit.xsd"
+	bootstrap="__tests__/php/bootstrap.php"
+	backupGlobals="false"
+	colors="true"
+	convertErrorsToExceptions="true"
+	convertNoticesToExceptions="true"
+	convertWarningsToExceptions="true"
+	stopOnFailure="false"
+	cacheResult="false"
+>
+	<coverage>
+		<include>
+			<directory suffix=".php">./includes/</directory>
+		</include>
+		<exclude>
+			<directory>./tests/</directory>
+			<directory>./vendor/</directory>
+			<directory>./node_modules/</directory>
+		</exclude>
+		<report>
+			<html outputDirectory="coverage/html"/>
+			<clover outputFile="coverage/clover.xml"/>
+		</report>
+	</coverage>
+	<testsuites>
+		<testsuite name="WP Agentic AI CMS Plugin Tests">
+			<directory prefix="test-" suffix=".php">./__tests__/php/</directory>
+		</testsuite>
+	</testsuites>
+	<php>
+		<ini name="display_errors" value="1" />
+		<ini name="error_reporting" value="E_ALL" />
+		<env name="WP_TESTS_DOMAIN" value="example.org" />
+		<env name="WP_TESTS_EMAIL" value="admin@example.org" />
+		<env name="WP_TESTS_TITLE" value="Test Blog" />
+	</php>
+	<logging>
+		<junit outputFile="coverage/junit.xml"/>
+	</logging>
+</phpunit>

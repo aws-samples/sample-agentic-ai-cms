@@ -1,0 +1,22 @@
+{
+	"root": true,
+	"extends": [
+    "eslint:recommended",
+    "plugin:@typescript-eslint/eslint-recommended",
+    "plugin:@typescript-eslint/recommended"
+	],
+	"ignorePatterns": [
+		"coverage/**",
+		"build/**",
+		"vendor/**",
+		"node_modules/**",
+		"*.min.js",
+		"*.d.ts",
+		"*.js",
+		".eslintrc"
+	],
+	"parser": "@typescript-eslint/parser",
+	"parserOptions": {
+    "project": true
+  }
+}

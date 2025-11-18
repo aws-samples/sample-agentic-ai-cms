@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@plugin "@tailwindcss/typography";
+
+/* WordPressのスタイルを上書きしないようにする */
+
+@layer base {
+
+  :root {
+    --wp-admin-theme-color: #2271b1;
+    --wp-admin-theme-color-darker-10: #135e96;
+    --wp-admin-theme-color-darker-20: #0a4b82;
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "agentic-ai-cms/cms",
+  "description": "WordPress plugin for AI workflow engine",
+  "type": "wordpress-plugin",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.5",
+    "wp-phpunit/wp-phpunit": "^6.0",
+    "yoast/phpunit-polyfills": "^1.0",
+    "phpstan/phpstan": "^1.0",
+    "szepeviktor/phpstan-wordpress": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "WpAgenticAICMS\\": "includes/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "WpAgenticAICMS\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "test:coverage": "phpunit --coverage-html coverage/html --coverage-clover coverage/clover.xml",
+    "test:watch": "phpunit-watcher watch",
+    "phpstan": "phpstan analyse --memory-limit=512M",
+    "phpstan:baseline": "phpstan analyse --generate-baseline --memory-limit=512M"
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  }
+}

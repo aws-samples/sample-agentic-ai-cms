@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage directory used by tools like istanbul
+coverage
+
+# Compiled binary addons (https://nodejs.org/api/addons.html)
+build/
+
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# dotenv environment variables file
+.env
+
+# Mac files
+.DS_Store
+
+# Generated assets
+/build
+/vendor
+.phpunit.result.cache
+@agentic-ai-cms
+tsconfig.tsbuildinfo
+
+# E2E test results
+/e2e-results/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
+sample/

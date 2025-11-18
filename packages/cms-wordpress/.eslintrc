@@ -1,0 +1,35 @@
+{
+	"root": true,
+	"extends": [
+		"plugin:@typescript-eslint/recommended",
+		"plugin:@wordpress/eslint-plugin/recommended",
+	],
+	"ignorePatterns": [
+		"coverage/**",
+		"build/**",
+		"vendor/**",
+		"node_modules/**",
+		"*.min.js",
+		"*.d.ts",
+		"*.js",
+		".eslintrc"
+	],
+	"parser": "@typescript-eslint/parser",
+	"settings": {
+		"import/parsers": {
+			"@typescript-eslint/parser": [".ts", ".tsx", ".d.ts"],
+		},
+		"import/resolver": {
+			"typescript": {
+				"project": "./tsconfig.json",
+			},
+		},
+	},
+	"rules": {
+		"no-console": "off",
+		"@typescript-eslint/no-explicit-any": "off",
+		"@typescript-eslint/no-require-imports": "off",
+		"prettier/prettier": "off",
+		"@wordpress/no-unused-vars-before-return": "off"
+	},
+}

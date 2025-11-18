@@ -1,0 +1,657 @@
+admin:
+  confirm_dialog:
+    confirm: Confirm
+    cancel: Cancel
+    processing: Processing...
+  prompt_:
+    edit: Edit Prompt
+    create: Add new prompt
+    label_name: Name
+    label_description: Description
+    label_category: Categories
+    label_model: Model
+    label_style: Style
+    use_agent: Use Agent
+    msg_use_agent: Checking this will enable the AI agent function.
+    label_prompt_text: Prompt text
+    placeholder_prompt_text: Please enter the prompt text to be sent to AI.
+    btn_cancel: Cancel
+    msg_saving: Saving...
+    btn_save: Save
+  prompt_list_item:
+    default: Default
+    enabled: Enabled
+    disabled: Disabled
+    edit: Edit
+    copy: Copy
+    delete: Delete
+  style_:
+    edit: Edit Style
+    create_new: Add new style
+    label_name: Name
+    label_language: Language
+    label_description: Explanation
+    label_system_prompt: System Prompt
+    prompt_system_prompt: Please enter a system prompt to determine the style of the AI response.
+    action_cancel: Cancel
+    message_saving: Saving...
+    action_save: Save
+  style_list_item:
+    default: Default
+    enabled: Enable
+    disabled: Disabled
+    edit: Edit
+    copy: Copy
+    delete: Delete
+  admin_settings:
+    settings_saved_successfully: Settings saved successfully!
+    failed_to_save_settings: Failed to save settings.
+    page_title: Agentic AI Content Management System - Admin Settings
+    api_configuration: API Configuration
+    api_endpoint: API Endpoint
+    aws_api_gateway_endpoint_url: AWS API Gateway endpoint URL
+    cognito_authentication_configuration: Cognito Authentication Configuration
+    user_pool_id: User Pool ID
+    aws_cognito_user_pool_id: AWS Cognito User Pool ID
+    user_pool_client_id: User Pool Client ID
+    aws_cognito_user_pool_client_id: AWS Cognito User Pool Client ID
+    identity_pool_id: Identity Pool ID
+    aws_cognito_identity_pool_id: AWS Cognito Identity Pool ID
+    region: Region
+    aws_region: AWS Region
+    agentcore_configuration: Agent Core Configuration
+    agentcore_runtime_arn: Agent Core Runtime ARN
+    aws_lambda_arn_for_agentcore_runtime: AWS Lambda ARN for AgentCore runtime
+    saving: Saving...
+    save_settings: Save Settings
+  dashboard:
+    style_updated: The style has been updated.
+    new_style_added: A new style has been added.
+    error_saving_style: An error occurred while saving the style.
+    style_deleted: The style has been deleted.
+    error_deleting_style: An error occurred while deleting the style.
+    style_enabled: Style has been enabled.
+    style_disabled: Style has been disabled.
+    error_updating_style: An error occurred while updating the style.
+    style_copied: Style has been copied.
+    error_copying_style: An error occurred while copying the style.
+    prompt_updated: The prompt has been updated.
+    new_prompt_added: A new prompt has been added.
+    error_saving_prompt: An error occurred while saving the prompt.
+    prompt_deleted: The prompt has been deleted.
+    error_deleting_prompt: An error occurred while deleting the prompt.
+    prompt_enabled: Prompt has been enabled.
+    prompt_disabled: The prompt has been disabled.
+    error_updating_prompt: An error occurred while updating the prompt.
+    prompt_copied: Copied the prompt.
+    error_copying_prompt: An error occurred while copying the prompt.
+    authentication_required: Authentication Required
+    authenticate_to_access: You need to authenticate to access the dashboard.
+    go_to_authentication: Sign In
+    title: Agentic AI CMS Dashboard
+    ai_styles: AI Style
+    ai_prompts: AI Prompt
+    add_new_style: Add new style
+    no_styles_add_new: There are no styles. Please add a new style.
+    default_style: Default style
+    custom_style: Custom Styles
+    add_new_prompt: Add new prompt
+    no_prompts_add_new: No prompt available. Please add a new prompt.
+    delete_style: Remove style
+    confirm_delete_style: Are you sure you want to delete this style? This action cannot be undone.
+    delete: Delete
+    delete_prompt: Delete Prompt
+    confirm_delete_prompt: Are you sure you want to delete this prompt? This action cannot be undone.
+  setting:
+    title: User Authentication
+    user_settings: Agentic AI CMS - User Settings
+    language_settings: Language Settings
+    language: Language
+    language_help: Select display language
+    authentication_method: Cognito Authentication
+    authentication_success: Authentication Successful
+    authentication_success_message: You are now authenticated and can use Agentic AI CMS features.
+common:
+  status_indicator:
+    completed: Done
+    error: Error
+    processing: Processing
+    pending: Waiting
+    unknown: Unknown
+    manual_update: Manual Update
+    auto_updating: Updating automatically
+    auto_update: Automatic refresh
+editor:
+  article_generator_:
+    title: Create Article
+    asset_required_message: To generate an article, a completed asset is required.
+    asset_selection_prompt: Please select the assets to be used for article generation.
+    generated_article: Generated articles
+    insert_to_editor: Insert into editor
+    close: Close
+    character_count: Character count
+    article_type: Article Type
+    ai_model: AI Model
+    select_ai_model: Please select an AI model.
+    style: Style
+    default: Default
+    use_default_style: Use the default writing style".
+    additional_instructions: Additional instructions (optional)
+    additional_instructions_placeholder: Please enter any additional instructions for article generation.
+    additional_instructions_description: Please enter if you have specific perspectives or requirements.
+    select_assets: Select the assets to be used for article generation.
+    selecting: Selected
+    select_images: 'Select images to include in the article:'
+    select_assets_first: Please select an asset and then select an image.
+    recommended_thumbnail: Recommended Thumbnail
+    thumbnail_selection: Thumbnail selection
+    other_frames: Other frames
+    frame_selection: Frame selection
+    assets_selected: Select {{number}} assets
+    images_selected: Select
+    images_ready: Image data preparation complete.
+    images_preparing: Preparing image data...
+    generating: Generating...
+    generate_with_assets: Generate an article using the selected asset
+  assistance_:
+    writing_settings: Writing Settings
+    adjust_article_writing_style_and_settings: Adjust the writing style and settings of the article.
+    text_style: Text Style
+    model_used: Model in Use
+    select_ai_model: Please select an AI model.
+    proofreading: Proofreading support
+    proofread_and_improve_article: I will proofread, refine, and suggest improvements for the text.
+    start_proofreading: Start review
+    fact_checking: Verify facts
+    verify_article_content_and_sources: We verify the facts in the article content and sources.
+    start_fact_checking: Start fact verification.
+    style_unification: Style unification
+    check_tone_and_expression_consistency: Checks the consistency of the tone and expression in the text.
+    start_style_check: Start text style check
+    proofreading_support: Review Support
+    implement_proofreading_support: Implement the proofreading support function here.
+    implement_style_unification: Implement the function to unify the text style here.
+  fact_check_:
+    select_asset_group: Select Asset Group (Optional)
+    label: Fact Check
+    collapse: Collapse
+    view_details: View details
+    reference_asset_group: Asset Reference Group (Optional)
+    asset_group_fact_check_description: The selected asset group will be fact-checked against its contents.
+    execute: Fact check execution
+    processing_status: Processing Status
+    saved_result: Saved Fact Check Results
+    loading_report: Loading report...
+    display: Display
+    no_result: There are no fact check results for this asset group.
+    overview: Overview
+    extracted_facts: Extracted facts
+    confidence: Trust
+    detailed_result: View Details
+    category_label: 'Categories:'
+    confidence_label: 'Trust level:'
+    verified: Verified
+    needs_correction: Needs Correction
+    needs_confirmation: Confirm
+    source_label: 'Source:'
+    error_message: 'An error has occurred:'
+  format_toolbar:
+    ai_assistant: AI Assistant
+  editor:
+    media:
+      initial_language_setting: 'MediaAnalysisComponent - Initial language setting:'
+      language_setting_changed: 'MediaAnalysisComponent - Language setting changed:'
+      insufficient_media_info: Insufficient media information
+      image_data_fetch_failed: 'Failed to fetch image data:'
+      llm_direct_call_request: 'LLM direct call request:'
+      llm_analysis_result: 'LLM analysis result:'
+      json_parse_success: 'JSON parsing successful:'
+      json_parse_failed: 'JSON parsing failed, processing as string:'
+      parse_target_text: 'Parse target text:'
+      ai_generated_title: AI Generated Title
+      tags: Tags
+      extracted_data: 'Extracted data:'
+      generation_result_set: 'Generation result set:'
+      unexpected_analysis_result: 'Analysis result is not in expected format:'
+      media_analysis_error: 'Media analysis error:'
+      unexpected_error_during_generation: An unexpected error occurred during generation
+      alt_text: Alt Text
+      title: Title
+      caption: Caption
+      description: Description
+      applied: Applied!
+      apply_alt_text: Apply this Alt Text
+      apply_title: Apply this Title
+      apply_caption: Apply this Caption
+      apply_description: Apply this Description
+      generating: Generating...
+      generate_metadata_with_ai: 🤖 Generate Metadata with AI
+      close_advanced_settings: ▼ Close Advanced Settings
+      open_advanced_settings: ▶ Open Advanced Settings
+      model_selection: Model Selection
+      language_selection: Language Selection
+      language_change: 'Language change:'
+      japanese: 日本語
+      english: English
+    media_asset_group: Media Asset Group
+    media_file_generated_asset_group: Media File Generated Asset Group
+    file_select_or_drag_drop: Select file or drag & drop
+    supported_formats: 'Supported formats: Audio, Video, PDF, Word, Text'
+    uploading: Uploading...
+    upload: Upload
+    processing_status: Processing Status
+    processing: Processing
+    completed: Completed
+    failed: Failed
+    pending: Pending
+    transcription_completed: Transcription Completed
+    transcription_failed: Transcription Failed
+    analysis_completed: Analysis Completed
+    analysis_failed: Analysis Failed
+    file_uploaded: File uploaded successfully
+    file_upload_failed: File upload failed
+    processing_started: Processing started
+    processing_completed: Processing completed
+    processing_failed: Processing failed
+    transcription_text: Transcription Text
+    analysis_result: Analysis Result
+    download_transcription: Download Transcription
+    copy_transcription: Copy Transcription
+    copy_analysis: Copy Analysis
+    copied_to_clipboard: Copied to clipboard
+    copy_failed: Copy failed
+    no_transcription_available: No transcription available
+    no_analysis_available: No analysis available
+    retry_processing: Retry Processing
+    delete_asset: Delete Asset
+    confirm_delete: Are you sure you want to delete this asset?
+    asset_deleted: Asset deleted
+    delete_failed: Delete failed
+    refresh_status: Refresh Status
+    status_updated: Status updated
+    status_update_failed: Status update failed
+    file_too_large: File size is too large
+    unsupported_file_type: Unsupported file type
+    network_error: Network error occurred
+    server_error: Server error occurred
+    unknown_error: Unknown error occurred
+  media:
+    settings_loaded_from_api: Settings loaded from API
+    cognito_settings_incomplete: 'Cognito settings are incomplete:'
+    required_settings: 'Required settings: region, userPoolId, userPoolClientId, identityPoolId'
+    api_settings_incomplete: 'API settings are incomplete:'
+    settings_load_failed: 'Failed to load settings:'
+    missing_required_attributes: 'Missing required attributes for media analysis asset group:'
+    analysis_container_initialized: 'Media analysis asset group initialized:'
+    analysis_container_init_failed: 'Failed to initialize media analysis asset group:'
+    detected_analysis_containers: 'Detected media analysis asset groups:'
+    media_frame_not_ready: Media frame is not ready
+    media_modal_opened: Media modal opened
+    attachment_details_displayed: Attachment details displayed
+    selection_state_changed: Selection state changed
+    required_settings_not_loaded: Required settings for media analysis could not be loaded.
+    dom_change_detected: 'DOM change detected: Running backup scan'
+    final_scan: 'MediaAnalysis: Final confirmation scan'
+    initial_language_setting: 'MediaAnalysisComponent - Initial language setting:'
+    language_setting_changed: 'MediaAnalysisComponent - Language setting changed:'
+    insufficient_media_info: Insufficient media information
+    image_data_fetch_failed: 'Failed to fetch image data:'
+    llm_direct_call_request: 'LLM direct call request:'
+    llm_analysis_result: 'LLM analysis result:'
+    json_parse_success: 'JSON parsing successful:'
+    json_parse_failed: 'JSON parsing failed, processing as string:'
+    parse_target_text: 'Parse target text:'
+    ai_generated_title: AI Generated Title
+    tags: Tags
+    extracted_data: 'Extracted data:'
+    generation_result_set: 'Generation result set:'
+    unexpected_analysis_result: 'Analysis result is not in expected format:'
+    media_analysis_error: 'Media analysis error:'
+    unexpected_error_during_generation: An unexpected error occurred during generation
+    alt_text: Alt Text
+    title: Title
+    caption: Caption
+    description: Description
+    applied: Applied!
+    apply_alt_text: Apply this Alt Text
+    apply_title: Apply this Title
+    apply_caption: Apply this Caption
+    apply_description: Apply this Description
+    generating: Generating...
+    generate_metadata_with_ai: 🤖 Generate Metadata with AI
+    close_advanced_settings: ▼ Close Advanced Settings
+    open_advanced_settings: ▶ Open Advanced Settings
+    model_selection: Model Selection
+    language_selection: Language Selection
+    language_change: 'Language change:'
+    japanese: 日本語
+    english: English
+    media_asset_group: Media Asset Groups
+    media_file_generated_asset_group: Asset groups generated from media files.
+    file_select_or_drag_drop: Select a file or drag & drop
+    supported_formats: 'Supported formats: audio, video, PDF, Word, text.'
+    uploading: Uploading...
+    upload: Upload
+    processing_status: Processing status
+    transcription: Transcription
+    analysis_results: Analysis results
+    generated_article: Generated articles
+    regenerate_article: Regenerate article
+    custom_prompt: Custom Prompt
+    default_prompt_placeholder: The default prompt will be used if the field is left blank.
+    regenerate_article_action: Regenerate article
+  sidebar:
+    app_title: Agentic AI CMS
+    logo_text: Agential AI CMS
+    support: Support
+    workflows: Workflow
+  text_enhancement_:
+    ai_assistant: AI Assistant
+  text_generation_:
+    title_only: Title only
+    use_article_title: Use the article title as-is
+    short_description: Introduce in a few words.
+    article_summary: Introduce the article in 1-2 sentences.
+    detailed_introduction: More detailed introduction
+    detailed_article_content: Detailed introduction of the article content
+    question_hook: Question hook type
+    reader_engaging_question: Start with a thought-provoking question to capture the reader's interest.
+    trending_topic: Trending
+    focus_on_popularity: Introducing content with a focus on topicality
+    value_proposition: Value Proposition
+    highlight_article_value: Emphasize the value obtained from the article.
+    casual_tone: Casual
+    friendly_tone: Friendly tone
+    business_formal: Business
+    professional_tone: Formal and professional
+    engagement_focused: Emphasize engagement
+    encourage_likes_shares: Encourage likes and retweets.
+    news_style: News-like
+    objective_reporting: A tone of objective reporting, like that of news articles.
+    educational: Instructional
+    provide_insights: Providing learning and insights
+    no_style: No Style
+    article_info: Article Information
+    label_title: 'Title:'
+    title_not_set: Title is not set.
+    label_content: 'Content:'
+    content_unavailable: Unable to retrieve article content
+    generation_settings: Generate Settings
+    generation_type: Generation Type
+    post_style: Post Style
+    tone_style: Style
+    apply_tone_style: Apply article style.
+    additional_instructions: Additional instructions (optional)
+    special_requirements_prompt: Please enter any special requests...
+    special_requirements_description: If you want to include specific keywords or use special expressions
+    generating: Generating...
+    generate_tweet: Generate a tweet
+    generated_tweet: Generated tweets
+    regenerate: Generate
+    character_limit_exceeded: The text exceeds the character limit. Please regenerate or edit manually.
+    copy_complete: Copy completed!
+    copy_to_clipboard: Copy to clipboard
+    usage_tips: How to use
+    usage_step_1: Please write and edit the article, then press the generate button.
+    usage_step_2: >-
+      Create the optimal post by combining the generation type and posting
+      style.
+    usage_step_3: >-
+      We recommend regenerating or manually editing if the character count is
+      over the limit.
+    usage_step_4: The generated text can be posted to Twitter as-is.
+  workflow_:
+    create_draft: Create draft
+    auto_generate_draft_from_multimedia: Automatically generate drafts from audio, video, and PDF files.
+    start_create_draft: Start creating a draft
+    multimedia_integration: Multimedia Integration
+    configure_media_platform_integration: Set up integrations with social media and media platforms.
+    configure_media_integration: Set up media integration
+    social_media_integration: Social media integration
+    generate_text: Generate Text
+    generate_vertical_video: Vertical Video Creation
+    create_text: Create text
+    create_video: Create a video
+    video_generation_feature_coming_soon: Coming Soon
+  article_generation_section:
+    title: Create Article
+    asset_required_message: To generate an article, completed assets are required.
+    generate_article: Create Article
+  asset_list_item:
+    processing_started: 'Start processing:'
+    analyzing: Analyzing...
+    action: Action
+    download: Download
+    retry_analysis: Retry analysis
+    rerun_analysis: Rerun analysis
+    delete: Delete
+  asset_list_section:
+    asset: Assets
+    no_assets: There are no assets.
+  asset_preview:
+    video: Video
+    browser_not_support_video: Your browser does not support video.
+    extracted_frames: Extracted frames
+    optimized_thumbnail: Optimal Thumbnail
+    analysis_tiles: Tile image for AI analysis
+    capture_frame: Capture frame
+    video_frame: Video Frame
+    audio: Voice
+    browser_not_support_audio: Your browser does not support audio.
+    image: Image
+    pdf_document: PDF document
+    open_pdf_in_new_tab: PDF preview will open in a new tab.
+    open_pdf: Open PDF
+    unsupported_file_format: This file format is not supported for preview.
+    preview: Preview
+    download: Download
+  asset_upload_section:
+    upload_file: Upload file
+    supported_file_types: You can upload audio, video, PDF, and text files.
+    uploading: Uploading...
+    select_file: Select file
+    error_no_api_url: API URL is not set.
+    error_no_asset_group: The asset group has not been selected.
+    supported_formats: 'Supported formats: MP3, WAV, MP4, MOV, AVI, PDF, TXT, DOC, DOCX'
+    upload_status: Upload status
+    status_pending: Waiting
+    status_uploading: Uploading
+    status_complete: Upload complete.
+    status_processing: Processing
+    status_success: Done
+    status_error: Error
+  title_edit_section:
+    save: Save
+    cancel: Cancel
+  utils:
+    complete: Done
+    processing: Loading
+    failure: Failure
+    pending: Waiting
+    unknown: Unknown
+  artifact_detail_view:
+    back: Back
+    retry_analysis: Retry analysis
+    rerun_analysis: Rerun analysis
+    analysis_error: Error in analysis
+    analyzing: Analyzing
+    analyzing_asset_message: Analyzing assets. Please wait.
+    preview: Preview
+    basic_info: Basic Information
+    type: Type
+    mime_type: MIME type
+    status: Status
+    created_at: Created date
+    updated_at: Last Updated
+    content: Content
+    transcription_result: Transcription result
+    ai_analysis_result: AI Analysis Result
+    summary: Summary
+    key_points: Key points
+    generated_article: Generated article
+    original_content: Original Content
+    no_content: There is no content.
+    processing_info: Processing Information
+    transcription_job_name: Transcription Job Name
+  asset_group_create_view:
+    back: Back
+    create_new_asset_group: Create a new asset group.
+    title: Title
+    title_placeholder: Enter the title of the asset group
+    description: Description (Optional)
+    description_placeholder: Enter an explanation for the asset group
+    creating: Creating...
+    create: Create
+    cancel: Cancel
+  asset_group_detail_view:
+    delete_confirmation_message: Are you sure you want to delete this? This action cannot be undone.
+    reanalyze_selected_assets: Do you want to re-analyze the selected asset(s)?
+    delete_asset: Do you want to delete this asset?
+    loading: Loading...
+    back: Back
+    batch_reanalyze: Batch Reanalysis
+    update: Update
+    delete: Delete
+    asset: Assets
+    generate_article: Create Article
+  asset_group_list_view:
+    loading_message: Loading...
+    no_asset_groups: There are no asset groups.
+    create_new: Create new
+    asset_group_label: Asset group
+  short_video_creation_:
+    return_to_list: Return to list
+    create_new_short_video: Create a new short video.
+    step_1_select_asset_group: 'Step 1: Select asset group'
+    back: Back
+    asset_group: Asset Group
+    step_2_select_assets: 'Step 2: Select assets to use in the video (multiple selections allowed)'
+    assets_selected: X assets are selected
+    next: Next
+    assets_selected_1: X asset(s) selected
+    step_3_video_details: 'Step 3: Detailed Video Settings'
+    video_title: Video Title
+    video_title_placeholder: Please enter the video title.
+    video_description: Video description
+    video_description_placeholder: Enter video description (optional)
+    video_style: Video style
+    video_style_default: Default
+    video_style_news: News-style
+    video_style_explainer: Tutorial video
+    video_style_promo: Promotion
+    selected_assets: Selected Assets
+    delete: Delete
+    creating: Creating...
+    create_video: Create video
+    video_creation_in_progress: Creating video
+    video_created_successfully: Video creation complete!
+    redirecting_to_list: The video was successfully created. Returning to the list page...
+    video_creation_failed: Video creation failed.
+    unknown_error: An unknown error has occurred.
+    creating_video: Creating video...
+    job_id: Job ID
+    upload_failure_message: Failed to create video
+    select_at_least_one_asset: Please select at least one asset.
+    asset_s3_key_not_found: The selected asset does not have an S3 key.
+    default_title: Untitled short video
+    creation_error_message: An error occurred while creating the video.
+    asset_type_image: Image
+    asset_type_video: Videos
+    asset_type_audio: Voice
+    asset_type_pdf: PDF
+    asset_type_document: Document
+    asset_type_file: File
+    loading_assets_message: Loading assets...
+    create_short_video: Create a short video.
+    create_new_short_video_1: Create a new short video.
+    video_settings: Video settings
+    title_label: Title
+    title_placeholder: Please enter the title of the short video.
+    description_label: Description
+    description_optional_label: Optional
+    description_placeholder: Please enter a description for the short video.
+    creating_video_message: Creating a video...
+    error_message: An error has occurred.
+    select_assets: Asset selection
+    assets_selected_2: Selected
+    no_assets: No assets available
+    no_assets_in_group: This asset group has no assets yet.
+    assets_selected_count: X assets are selected.
+    select_at_least_one_asset_message: Please select at least one asset.
+    cancel: Cancel
+    creating_message: Creating...
+  short_video_list_:
+    title: Short Video List
+    create_new_video: Create a new video.
+    asset_group: Asset Group
+    select_asset_group: Select Asset Group
+    update: Update
+    loading_video_list: Loading video list...
+    no_videos: No videos available
+    no_videos_in_asset_group: There are no short video clips in this asset group yet.
+    create_first_video: Create the first video
+    select_asset_group_prompt: Please select an asset group
+    select_asset_group_to_view_videos: Please select an asset group to display short videos.
+    complete: Done
+    processing: Loading
+    pending: Waiting
+    failed: Failed
+    unknown_a: Unknown
+    unknown_b: Unknown
+    loading_short_videos: Loading short video...
+    short_videos: Short video
+    num_videos: videos
+    create_video: Create a video
+    no_short_videos: There are no short videos.
+    create_first_video_1: Let's create a short video from this asset group.
+    title_1: Title
+    status: Status
+    progress: Progress
+    created_at: Created date
+    actions: Action
+    untitled_video: Untitled video
+    error: Error
+    preview: Preview
+    confirm: Confirm
+    auto_updating: Updating automatically
+    short_video_preview: Video preview
+    close: Close
+  short_video_:
+    asset_group_select: Select Asset Group
+    list_title: Short video list
+    list_heading: Short video list
+    create_btn: Create a short video".
+    title: Short films
+    back_btn: Back
+  short_video_preview:
+    processing_pending: Processing...
+    processing_in_progress: Loading...
+    completed: Done
+    error: Error
+    browser_not_supported: Your browser does not support video.
+    create: Create
+    complete: Done
+    style: Style
+    fullscreen: Zoom in
+    download: Download
+    short_video: Short videos
+    close: Close
+    created_at: Creation Date
+    completed_at: Completion date/time
+  asset_group_selection_:
+    loading_asset_groups: Loading asset groups...
+    asset_groups: Asset Group
+    select_asset_group_for_short_video: Please select an asset group to create a short video.
+    update: Update
+    create_asset_group: Create Asset Group
+    no_asset_groups: Asset groups do not exist.
+    create_asset_group_first: Please create an asset group first to create a short video.
+    name: Name
+    description: Explanation
+    status: Status
+    created_at: Created on
+    no_description: None
+    published: Published
+    draft: Draft
+    unknown: Unknown
+    asset_groups_count: Assets

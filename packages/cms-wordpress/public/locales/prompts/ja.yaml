@@ -1,0 +1,5 @@
+# Japanese prompts
+prompts:
+  default: デフォルトプロンプト
+  article_generation: 記事生成プロンプト
+  fact_check: ファクトチェックプロンプト

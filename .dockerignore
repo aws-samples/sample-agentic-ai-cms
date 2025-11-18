@@ -1,0 +1,14 @@
+# CDK output directories
+**/cdk.out/
+**/node_modules/.cache/
+**/.git/
+**/.DS_Store
+**/dist/
+**/build/
+**/*.log
+**/coverage/
+**/.nyc_output/
+**/.vscode/
+**/.idea/
+**/tmp/
+**/temp/

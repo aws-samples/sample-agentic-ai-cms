@@ -1,0 +1,9 @@
+{
+  "name": "@agentic-ai-cms/types",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "private": true,
+  "dependencies": {
+    "ai": "^4.3.13"
+  }
+}

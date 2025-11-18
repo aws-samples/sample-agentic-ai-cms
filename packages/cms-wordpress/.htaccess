@@ -1,0 +1,4 @@
+# Allow YAML files
+<FilesMatch "\.(yaml|yml)$">
+    Require all granted
+</FilesMatch>

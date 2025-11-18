@@ -1,0 +1,7 @@
+{
+  "core": "WordPress/WordPress",
+  "plugins": ["."],
+  "mappings": {
+    "wp-content/plugins/agentic-ai-cms": "."
+  }
+}

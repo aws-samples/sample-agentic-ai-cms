@@ -1,0 +1,26 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./",
+    "declaration": true,
+    "declarationMap": true,
+    "lib": ["es2020", "dom", "dom.iterable"],
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+    "composite": true
+  },
+  "include": [
+    "./auth/**/*",
+    "./hooks/**/*",
+    "./api/**/*",
+    "./prompts/**/*",
+    "./types/**/*",
+    "./models/**/*",
+    "./utils/**/*",
+    "./index.ts"
+  ],
+  "exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.test.tsx"]
+}

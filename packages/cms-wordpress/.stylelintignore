@@ -1,0 +1,27 @@
+# Build outputs
+build/
+coverage/
+dist/
+cdk.out/
+
+# Dependencies
+node_modules/
+
+# Test outputs
+test-results/
+e2e-results/
+__tests__/
+tests/
+
+# Generated files
+*.min.css
+*.css.map
+
+# WordPress specific
+vendor/
+wp-content/uploads/
+
+# Temporary files
+.DS_Store
+.vscode/
+.idea/

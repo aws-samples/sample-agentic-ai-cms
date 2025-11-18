@@ -1,0 +1,23 @@
+# Build outputs
+.cache
+build
+coverage
+dist
+cdk.out
+
+# Dependencies
+node_modules
+vendor
+
+# Test outputs
+test-results
+e2e-results
+
+# Generated files
+package-lock.json
+theme.json
+*.min.js
+*.min.css
+
+# Temporary files
+.DS_Store

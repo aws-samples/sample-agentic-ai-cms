@@ -1,0 +1,653 @@
+admin:
+  confirm_dialog:
+    confirm: 確認
+    cancel: キャンセル
+    processing: 処理中…
+  prompt_:
+    edit: プロンプトを編集
+    create: 新しいプロンプトを追加
+    label_name: 名前
+    label_description: 説明
+    label_category: カテゴリー
+    label_model: モデル
+    label_style: スタイル
+    use_agent: エージェントを使用
+    msg_use_agent: チェックするとAIエージェント機能を使用します
+    label_prompt_text: プロンプトテキスト
+    placeholder_prompt_text: AIに送信するプロンプトテキストを入力してください
+    btn_cancel: キャンセル
+    msg_saving: 保存中…
+    btn_save: 保存
+  prompt_list_item:
+    default: デフォルト
+    enabled: 有効
+    disabled: 無効
+    edit: 編集
+    copy: コピー
+    delete: 削除
+  style_:
+    edit: スタイルを編集
+    create_new: 新しいスタイルを追加
+    label_name: 名前
+    label_language: 言語
+    label_description: 説明
+    label_system_prompt: システムプロンプト
+    prompt_system_prompt: AI応答のスタイルを決めるシステムプロンプトを入力してください
+    action_cancel: キャンセル
+    message_saving: 保存中…
+    action_save: 保存
+  style_list_item:
+    default: デフォルト
+    enabled: 有効
+    disabled: 無効
+    edit: 編集
+    copy: コピー
+    delete: 削除
+  admin_settings:
+    settings_saved_successfully: Settings saved successfully!
+    failed_to_save_settings: Failed to save settings.
+    page_title: Agentic AI CMS - Admin Settings
+    api_configuration: API Configuration
+    api_endpoint: API Endpoint
+    aws_api_gateway_endpoint_url: AWS API Gateway endpoint URL
+    cognito_authentication_configuration: Cognito Authentication Configuration
+    user_pool_id: User Pool ID
+    aws_cognito_user_pool_id: AWS Cognito User Pool ID
+    user_pool_client_id: User Pool Client ID
+    aws_cognito_user_pool_client_id: AWS Cognito User Pool Client ID
+    identity_pool_id: Identity Pool ID
+    aws_cognito_identity_pool_id: AWS Cognito Identity Pool ID
+    region: Region
+    aws_region: AWS Region (e.g., us-east-1)
+    agentcore_configuration: AgentCore Configuration
+    agentcore_runtime_arn: AgentCore Runtime ARN
+    aws_lambda_arn_for_agentcore_runtime: AWS Lambda ARN for AgentCore runtime
+    saving: Saving…
+    save_settings: Save Settings
+  dashboard:
+    style_updated: スタイルを更新しました
+    new_style_added: 新しいスタイルを追加しました
+    error_saving_style: スタイルの保存中にエラーが発生しました
+    style_deleted: スタイルを削除しました
+    error_deleting_style: スタイルの削除中にエラーが発生しました
+    style_enabled: スタイルを有効化しました
+    style_disabled: スタイルを無効化しました
+    error_updating_style: スタイルの更新中にエラーが発生しました
+    style_copied: スタイルをコピーしました
+    error_copying_style: スタイルのコピー中にエラーが発生しました
+    prompt_updated: プロンプトを更新しました
+    new_prompt_added: 新しいプロンプトを追加しました
+    error_saving_prompt: プロンプトの保存中にエラーが発生しました
+    prompt_deleted: プロンプトを削除しました
+    error_deleting_prompt: プロンプトの削除中にエラーが発生しました
+    prompt_enabled: プロンプトを有効化しました
+    prompt_disabled: プロンプトを無効化しました
+    error_updating_prompt: プロンプトの更新中にエラーが発生しました
+    prompt_copied: プロンプトをコピーしました
+    error_copying_prompt: プロンプトのコピー中にエラーが発生しました
+    authentication_required: Authentication Required
+    authenticate_to_access: You need to authenticate to access the dashboard.
+    go_to_authentication: Go to Authentication
+    title: Agentic AI CMS Dashboard
+    ai_styles: AI スタイル
+    ai_prompts: AI プロンプト
+    add_new_style: 新しいスタイルを追加
+    no_styles_add_new: スタイルがありません。新しいスタイルを追加してください。
+    default_style: デフォルトスタイル
+    custom_style: カスタムスタイル
+    add_new_prompt: 新しいプロンプトを追加
+    no_prompts_add_new: プロンプトがありません。新しいプロンプトを追加してください。
+    delete_style: スタイルを削除
+    confirm_delete_style: このスタイルを削除してもよろしいですか？この操作は元に戻せません。
+    delete: 削除
+    delete_prompt: プロンプトを削除
+    confirm_delete_prompt: このプロンプトを削除してもよろしいですか？この操作は元に戻せません。
+  setting:
+    title: Agentic AI CMS - User Authentication
+    user_settings: Agentic AI CMS - ユーザー設定
+    language_settings: 言語設定
+    language: 言語
+    language_help: 表示言語を選択してください
+    authentication_method: Cognito Authentication
+    authentication_success: Authentication Successful
+    authentication_success_message: You are now authenticated and can use Agentic AI CMS features.
+common:
+  status_indicator:
+    completed: 完了
+    error: エラー
+    processing: 処理中
+    pending: 待機中
+    unknown: 不明
+    manual_update: 手動更新
+    auto_updating: 自動更新中
+    auto_update: 自動更新
+editor:
+  article_generator_:
+    title: 記事生成
+    asset_required_message: 記事を生成するには、処理が完了したアセットが必要です。
+    asset_selection_prompt: 記事生成に使用するアセットを選択してください。
+    generated_article: 生成された記事
+    insert_to_editor: エディターに挿入
+    close: 閉じる
+    character_count: 文字数
+    article_type: 記事タイプ
+    ai_model: AIモデル
+    select_ai_model: AIモデルを選択してください
+    style: 文体スタイル
+    default: デフォルト
+    use_default_style: デフォルトの文体を使用します
+    additional_instructions: 追加指示（オプション）
+    additional_instructions_placeholder: 記事生成に関する追加の指示があれば入力してください…
+    additional_instructions_description: 特定の観点や要求事項がある場合に入力してください
+    select_assets: 記事生成に使用するアセットを選択
+    selecting: 選択中
+    select_images: '記事に含める画像を選択:'
+    select_assets_first: アセットを選択してから画像を選択してください
+    recommended_thumbnail: 推奨サムネイル
+    thumbnail_selection: サムネイル選択
+    other_frames: その他のフレーム
+    frame_selection: フレーム選択
+    assets_selected: {{number}} 個のアセットを選択
+    images_selected: 個の画像を選択
+    images_ready: 個の画像データ準備完了
+    images_preparing: 画像データを準備中…
+    generating: 生成中…
+    generate_with_assets: 選択したアセットで記事を生成
+  assistance_:
+    writing_settings: 執筆設定
+    adjust_article_writing_style_and_settings: 記事の執筆スタイルや設定を調整します
+    text_style: 文章スタイル
+    model_used: 使用モデル
+    select_ai_model: AIモデルを選択してください
+    proofreading: 校閲支援
+    proofread_and_improve_article: 文章の校正、推敲、改善提案を行います
+    start_proofreading: 校閲を開始
+    fact_checking: 事実確認
+    verify_article_content_and_sources: 記事内容の事実確認とソースの検証を行います
+    start_fact_checking: 事実確認を開始
+    style_unification: 文体統一
+    check_tone_and_expression_consistency: 文章のトーンや表現の統一性をチェックします
+    start_style_check: 文体チェックを開始
+    proofreading_support: 校閲支援
+    implement_proofreading_support: 校閲支援の機能をここに実装します
+    implement_style_unification: 文体統一の機能をここに実装します
+  fact_check_:
+    select_asset_group: アセットグループを選択（任意）
+    label: ファクトチェック
+    collapse: 折りたたむ
+    view_details: 詳細を表示
+    reference_asset_group: 参照アセットグループ（任意）
+    asset_group_fact_check_description: アセットグループを選択すると、その内容と照合してファクトチェックを行います。
+    execute: ファクトチェック実行
+    processing_status: 処理状況
+    saved_result: 保存されたファクトチェック結果
+    loading_report: レポートを読み込み中…
+    display: 表示
+    no_result: このアセットグループのファクトチェック結果はありません
+    overview: 概要
+    extracted_facts: 抽出された事実
+    confidence: 信頼度
+    detailed_result: 詳細結果
+    category_label: 'カテゴリ:'
+    confidence_label: '信頼度:'
+    verified: 検証済み
+    needs_correction: 要修正
+    needs_confirmation: 要確認
+    source_label: '参照ソース:'
+    error_message: 'エラーが発生しました:'
+  format_toolbar:
+    ai_assistant: AIアシスタント
+  editor:
+    media:
+      initial_language_setting: 'MediaAnalysisComponent - 初期言語設定:'
+      language_setting_changed: 'MediaAnalysisComponent - 言語設定変更:'
+      insufficient_media_info: メディア情報が不足しています
+      image_data_fetch_failed: '画像データの取得に失敗:'
+      llm_direct_call_request: 'LLM直接呼び出しリクエスト:'
+      llm_analysis_result: 'LLM分析結果:'
+      json_parse_success: 'JSON解析成功:'
+      json_parse_failed: 'JSON解析失敗、文字列として処理:'
+      parse_target_text: 'パース対象テキスト:'
+      ai_generated_title: AI生成タイトル
+      tags: タグ
+      extracted_data: '抽出されたデータ:'
+      generation_result_set: '生成結果を設定:'
+      unexpected_analysis_result: '分析結果が期待された形式ではありません:'
+      media_analysis_error: 'メディア分析エラー:'
+      unexpected_error_during_generation: 生成中に予期せぬエラーが発生しました
+      alt_text: Altテキスト
+      title: タイトル
+      caption: キャプション
+      description: 説明
+      applied: 適用しました！
+      apply_alt_text: このAltテキストを適用
+      apply_title: このタイトルを適用
+      apply_caption: このキャプションを適用
+      apply_description: この説明を適用
+      generating: 生成中...
+      generate_metadata_with_ai: 🤖 AIでメタデータ生成
+      close_advanced_settings: ▼ 詳細設定を閉じる
+      open_advanced_settings: ▶ 詳細設定を開く
+      model_selection: モデル選択
+      language_selection: 言語選択
+      language_change: '言語変更:'
+      japanese: 日本語
+      english: English
+    media_asset_group: メディアアセットグループ
+    media_file_generated_asset_group: メディアファイルからの生成アセットグループ
+    file_select_or_drag_drop: ファイルを選択またはドラッグ＆ドロップ
+    supported_formats: '対応形式: 音声、動画、PDF、Word、テキスト'
+    uploading: アップロード中…
+    upload: アップロード
+    processing_status: 処理状態
+    processing: 処理中
+    completed: 完了
+    failed: 失敗
+    pending: 待機中
+    transcription_completed: 文字起こし完了
+    transcription_failed: 文字起こし失敗
+    analysis_completed: 分析完了
+    analysis_failed: 分析失敗
+    file_uploaded: ファイルがアップロードされました
+    file_upload_failed: ファイルのアップロードに失敗しました
+    processing_started: 処理を開始しました
+    processing_completed: 処理が完了しました
+    processing_failed: 処理に失敗しました
+    transcription_text: 文字起こしテキスト
+    analysis_result: 分析結果
+    download_transcription: 文字起こしをダウンロード
+    copy_transcription: 文字起こしをコピー
+    copy_analysis: 分析結果をコピー
+    copied_to_clipboard: クリップボードにコピーしました
+    copy_failed: コピーに失敗しました
+    no_transcription_available: 利用可能な文字起こしがありません
+    no_analysis_available: 利用可能な分析結果がありません
+    retry_processing: 処理を再試行
+    delete_asset: アセットを削除
+    confirm_delete: 本当にこのアセットを削除しますか？
+    asset_deleted: アセットが削除されました
+    delete_failed: 削除に失敗しました
+    refresh_status: ステータスを更新
+    status_updated: ステータスが更新されました
+    status_update_failed: ステータスの更新に失敗しました
+    file_too_large: ファイルサイズが大きすぎます
+    unsupported_file_type: サポートされていないファイル形式です
+    network_error: ネットワークエラーが発生しました
+    server_error: サーバーエラーが発生しました
+    unknown_error: 不明なエラーが発生しました
+  media:
+    settings_loaded_from_api: 設定をAPIから読み込みました
+    cognito_settings_incomplete: 'Cognito設定が不完全です:'
+    required_settings: '必要な設定: region, userPoolId, userPoolClientId, identityPoolId'
+    api_settings_incomplete: 'API設定が不完全です:'
+    settings_load_failed: '設定の読み込みに失敗しました:'
+    missing_required_attributes: 'メディア分析アセットグループに必要な属性がありません:'
+    analysis_container_initialized: 'メディア分析アセットグループを初期化しました:'
+    analysis_container_init_failed: 'メディア分析アセットグループの初期化に失敗:'
+    detected_analysis_containers: '検出されたメディア分析アセットグループ:'
+    media_frame_not_ready: メディアフレームが準備できていません
+    media_modal_opened: メディアモーダルが開かれました
+    attachment_details_displayed: 添付ファイルの詳細が表示されました
+    selection_state_changed: 選択状態が変更されました
+    required_settings_not_loaded: メディア分析に必要な設定が読み込めませんでした。
+    dom_change_detected: 'DOM変更を検出: バックアップスキャンを実行'
+    final_scan: 'MediaAnalysis: 最終確認スキャン'
+    initial_language_setting: 'MediaAnalysisComponent - 初期言語設定:'
+    language_setting_changed: 'MediaAnalysisComponent - 言語設定変更:'
+    insufficient_media_info: メディア情報が不足しています
+    image_data_fetch_failed: '画像データの取得に失敗:'
+    llm_direct_call_request: 'LLM直接呼び出しリクエスト:'
+    llm_analysis_result: 'LLM分析結果:'
+    json_parse_success: 'JSON解析成功:'
+    json_parse_failed: 'JSON解析失敗、文字列として処理:'
+    parse_target_text: 'パース対象テキスト:'
+    ai_generated_title: AI生成タイトル
+    tags: タグ
+    extracted_data: '抽出されたデータ:'
+    generation_result_set: '生成結果を設定:'
+    unexpected_analysis_result: '分析結果が期待された形式ではありません:'
+    media_analysis_error: 'メディア分析エラー:'
+    unexpected_error_during_generation: 生成中に予期せぬエラーが発生しました
+    alt_text: Altテキスト
+    title: タイトル
+    caption: キャプション
+    description: 説明
+    applied: 適用しました！
+    apply_alt_text: このAltテキストを適用
+    apply_title: このタイトルを適用
+    apply_caption: このキャプションを適用
+    apply_description: この説明を適用
+    generating: 生成中...
+    generate_metadata_with_ai: 🤖 AIでメタデータ生成
+    close_advanced_settings: ▼ 詳細設定を閉じる
+    open_advanced_settings: ▶ 詳細設定を開く
+    model_selection: モデル選択
+    language_selection: 言語選択
+    language_change: '言語変更:'
+    japanese: 日本語
+    english: English
+    media_asset_group: メディアアセットグループ
+    media_file_generated_asset_group: メディアファイルからの生成アセットグループ
+    file_select_or_drag_drop: ファイルを選択またはドラッグ＆ドロップ
+    supported_formats: '対応形式: 音声、動画、PDF、Word、テキスト'
+    uploading: アップロード中…
+    upload: アップロード
+    processing_status: 処理状態
+    transcription: 文字起こし
+    analysis_results: 分析結果
+    generated_article: 生成された記事
+    regenerate_article: 記事の再生成
+    custom_prompt: カスタムプロンプト
+    default_prompt_placeholder: 空欄の場合はデフォルトのプロンプトを使用します
+    regenerate_article_action: 記事を再生成
+  sidebar:
+    app_title: Agentic AI CMS
+    logo_text: Agentic AI CMS
+    support: 支援
+    workflows: ワークフロー
+  text_enhancement_:
+    ai_assistant: AI アシスタント
+  text_generation_:
+    title_only: タイトルのみ
+    use_article_title: 記事タイトルをそのまま使用
+    short_description: 短文で紹介
+    article_summary: 1–2文で記事の概要を紹介
+    detailed_introduction: 詳細な紹介
+    detailed_article_content: 記事の内容を詳しく紹介
+    question_hook: 質問フック型
+    reader_engaging_question: 読者の関心を引く質問から始める
+    trending_topic: トレンド型
+    focus_on_popularity: 話題性を重視した紹介
+    value_proposition: 価値提案型
+    highlight_article_value: 記事から得られる価値を強調
+    casual_tone: カジュアル
+    friendly_tone: 親しみやすい口調
+    business_formal: ビジネス
+    professional_tone: フォーマルで専門的
+    engagement_focused: エンゲージメント重視
+    encourage_likes_shares: いいねやリツイートを促す
+    news_style: ニュース調
+    objective_reporting: 報道記事のような客観的な口調
+    educational: 教育的
+    provide_insights: 学びや気づきを提供
+    no_style: スタイルなし
+    article_info: 記事情報
+    label_title: 'タイトル:'
+    title_not_set: タイトルが設定されていません
+    label_content: '内容:'
+    content_unavailable: 記事内容が取得できません
+    generation_settings: 生成設定
+    generation_type: 生成タイプ
+    post_style: 投稿スタイル
+    tone_style: 文体スタイル
+    apply_tone_style: 記事の文体スタイルを適用します
+    additional_instructions: 追加指示（オプション）
+    special_requirements_prompt: 特別な要望があれば入力してください…
+    special_requirements_description: 特定のキーワードを含めたい、特別な表現を使いたいなど
+    generating: 生成中…
+    generate_tweet: ツイートを生成
+    generated_tweet: 生成されたツイート
+    regenerate: 再生成
+    character_limit_exceeded: ⚠️ 文字数制限を超えています。再生成するか、手動で編集してください。
+    copy_complete: コピー完了！
+    copy_to_clipboard: クリップボードにコピー
+    usage_tips: 💡 使用方法
+    usage_step_1: 記事を執筆・編集してから生成ボタンを押してください
+    usage_step_2: 生成タイプと投稿スタイルを組み合わせて最適な投稿を作成
+    usage_step_3: 文字数オーバーの場合は再生成するか手動編集をお勧めします
+    usage_step_4: 生成されたテキストはそのままTwitterに投稿できます
+  workflow_:
+    create_draft: 下書き作成
+    auto_generate_draft_from_multimedia: 音声、動画、PDFなどから下書きを自動生成します
+    start_create_draft: 下書き作成を開始
+    multimedia_integration: マルチメディア連携
+    configure_media_platform_integration: SNSやメディアプラットフォームとの連携を設定します
+    configure_media_integration: メディア連携を設定
+    social_media_integration: SNS連携
+    generate_text: テキスト生成
+    generate_vertical_video: 縦型動画生成
+    create_text: テキストを作成
+    create_video: 動画を作成
+    video_generation_feature_coming_soon: Coming Soon
+  article_generation_section:
+    title: 記事生成
+    asset_required_message: 記事を生成するには、完了したアセットが必要です
+    generate_article: 記事生成
+  asset_list_item:
+    processing_started: '処理開始:'
+    analyzing: 分析中…
+    action: アクション
+    download: ダウンロード
+    retry_analysis: 分析をリトライ
+    rerun_analysis: 分析を再実行
+    delete: 削除
+  asset_list_section:
+    asset: アセット
+    no_assets: アセットがありません
+  asset_preview:
+    video: 動画
+    browser_not_support_video: お使いのブラウザは動画をサポートしていません。
+    extracted_frames: 抽出されたフレーム
+    optimized_thumbnail: 最適サムネイル
+    analysis_tiles: AI分析用タイル画像
+    capture_frame: キャプチャフレーム
+    video_frame: 動画フレーム
+    audio: 音声
+    browser_not_support_audio: お使いのブラウザは音声をサポートしていません。
+    image: 画像
+    pdf_document: PDF文書
+    open_pdf_in_new_tab: PDFプレビューは別タブで開きます
+    open_pdf: PDFを開く
+    unsupported_file_format: このファイル形式のプレビューには対応していません
+    preview: プレビュー
+    download: ダウンロード
+  asset_upload_section:
+    upload_file: ファイルをアップロード
+    supported_file_types: 音声、動画、PDF、テキストファイルをアップロードできます
+    uploading: アップロード中…
+    select_file: ファイルを選択
+    error_no_api_url: API URLが設定されていません
+    error_no_asset_group: アセットグループが選択されていません
+    supported_formats: '対応形式: MP3, WAV, MP4, MOV, AVI, PDF, TXT, DOC, DOCX'
+    upload_status: アップロード状況
+    status_pending: 待機中
+    status_uploading: アップロード中
+    status_complete: アップロード完了
+    status_processing: 処理中
+    status_success: 完了
+    status_error: エラー
+  title_edit_section:
+    save: 保存
+    cancel: キャンセル
+  utils:
+    complete: 完了
+    processing: 処理中
+    failure: 失敗
+    pending: 待機中
+    unknown: 不明
+  artifact_detail_view:
+    back: 戻る
+    retry_analysis: 分析をリトライ
+    rerun_analysis: 分析を再実行
+    analysis_error: 分析エラー
+    analyzing: 分析中
+    analyzing_asset_message: アセットを分析しています。しばらくお待ちください。
+    preview: プレビュー
+    basic_info: 基本情報
+    type: タイプ
+    mime_type: MIMEタイプ
+    status: ステータス
+    created_at: 作成日時
+    updated_at: 更新日時
+    content: コンテンツ
+    transcription_result: 文字起こし結果
+    ai_analysis_result: AI分析結果
+    summary: 要約
+    key_points: キーポイント
+    generated_article: 生成された記事
+    original_content: 元のコンテンツ
+    no_content: コンテンツがありません
+    processing_info: 処理情報
+    transcription_job_name: 文字起こしジョブ名
+  asset_group_create_view:
+    back: 戻る
+    create_new_asset_group: 新しいアセットグループを作成
+    title: タイトル
+    title_placeholder: アセットグループのタイトルを入力
+    description: 説明（任意）
+    description_placeholder: アセットグループの説明を入力
+    creating: 作成中…
+    create: 作成
+    cancel: キャンセル
+  asset_group_detail_view:
+    delete_confirmation_message: を削除しますか？この操作は取り消せません。
+    reanalyze_selected_assets: 選択されたアセットを再分析しますか？
+    delete_asset: このアセットを削除しますか？
+    loading: 読み込み中…
+    back: 戻る
+    batch_reanalyze: 一括再分析
+    update: 更新
+    delete: 削除
+    asset: アセット
+    generate_article: 記事生成
+  asset_group_list_view:
+    loading_message: 読み込み中…
+    no_asset_groups: アセットグループがありません
+    create_new: 新しく作成
+    asset_group_label: アセットグループ
+  short_video_creation_:
+    return_to_list: 一覧に戻る
+    create_new_short_video: 新しい短編動画を作成
+    step_1_select_asset_group: 'ステップ 1: アセットグループを選択'
+    back: 戻る
+    asset_group: アセットグループ
+    step_2_select_assets: 'ステップ 2: 動画に使用するアセットを選択（複数可）'
+    assets_selected: 個のアセットが選択されています
+    next: 次へ
+    assets_selected_1: 個のアセット選択済み
+    step_3_video_details: 'ステップ 3: 動画の詳細設定'
+    video_title: 動画タイトル
+    video_title_placeholder: 動画のタイトルを入力してください
+    video_description: 動画の説明
+    video_description_placeholder: 動画の説明を入力してください（任意）
+    video_style: 動画スタイル
+    video_style_default: デフォルト
+    video_style_news: ニュース風
+    video_style_explainer: 解説動画
+    video_style_promo: プロモーション
+    selected_assets: 選択されたアセット
+    delete: 削除
+    creating: 作成中…
+    create_video: 動画を作成
+    video_creation_in_progress: 動画作成中
+    video_created_successfully: 動画作成完了！
+    redirecting_to_list: 動画が正常に作成されました。一覧ページに戻ります…
+    video_creation_failed: 動画作成に失敗しました
+    unknown_error: 不明なエラーが発生しました
+    creating_video: 動画を作成しています…
+    job_id: ジョブID
+    upload_failure_message: 動画作成に失敗しました
+    select_at_least_one_asset: 少なくとも1つのアセットを選択してください
+    asset_s3_key_not_found: 選択されたアセットにS3キーが見つかりませんでした
+    default_title: 無題の短編動画
+    creation_error_message: 動画作成中にエラーが発生しました
+    asset_type_image: 画像
+    asset_type_video: 動画
+    asset_type_audio: 音声
+    asset_type_pdf: PDF
+    asset_type_document: 文書
+    asset_type_file: ファイル
+    loading_assets_message: アセットを読み込み中…
+    create_short_video: 短編動画を作成
+    create_new_short_video_1: 新しい短編動画を作成します
+    video_settings: 動画設定
+    title_label: タイトル
+    title_placeholder: 短編動画のタイトルを入力してください
+    description_label: 説明
+    description_optional_label: 任意
+    description_placeholder: 短編動画の説明を入力してください
+    creating_video_message: 動画を作成中…
+    error_message: エラーが発生しました
+    select_assets: アセット選択
+    assets_selected_2: 選択中
+    no_assets: アセットがありません
+    no_assets_in_group: このアセットグループにはまだアセットがありません
+    assets_selected_count: 個のアセットが選択されています
+    select_at_least_one_asset_message: 少なくとも1つのアセットを選択してください
+    cancel: キャンセル
+    creating_message: 作成中…
+  short_video_list_:
+    title: 短編動画一覧
+    create_new_video: 新しい動画を作成
+    asset_group: アセットグループ
+    select_asset_group: アセットグループを選択
+    update: 更新
+    loading_video_list: 動画一覧を読み込み中…
+    no_videos: 動画がありません
+    no_videos_in_asset_group: このアセットグループには短編動画がまだありません。
+    create_first_video: 最初の動画を作成
+    select_asset_group_prompt: アセットグループを選択してください
+    select_asset_group_to_view_videos: 短編動画を表示するにはアセットグループを選択してください。
+    complete: 完了
+    processing: 処理中
+    pending: 待機中
+    failed: 失敗
+    unknown_a: 不明
+    unknown_b: 不明
+    loading_short_videos: 短編動画を読み込み中…
+    short_videos: 短編動画
+    num_videos: 件の動画
+    create_video: 動画を作成
+    no_short_videos: 短編動画がありません
+    create_first_video_1: このアセットグループから短編動画を作成してみましょう
+    title_1: タイトル
+    status: ステータス
+    progress: 進捗
+    created_at: 作成日
+    actions: アクション
+    untitled_video: 無題の動画
+    error: エラー
+    preview: プレビュー
+    confirm: 再確認
+    auto_updating: 自動更新中
+    short_video_preview: 短編動画プレビュー
+    close: 閉じる
+  short_video_:
+    asset_group_select: アセットグループを選択
+    list_title: 短編動画一覧
+    list_heading: 短編動画一覧
+    create_btn: 短編動画を作成
+    title: 短編動画
+    back_btn: 戻る
+  short_video_preview:
+    processing_pending: 処理待ち…
+    processing_in_progress: 処理中…
+    completed: 完了
+    error: エラー
+    browser_not_supported: お使いのブラウザは動画をサポートしていません。
+    create: 作成
+    complete: 完了
+    style: スタイル
+    fullscreen: 拡大表示
+    download: ダウンロード
+    short_video: 短編動画
+    close: 閉じる
+    created_at: 作成日時
+    completed_at: 完了日時
+  asset_group_selection_:
+    loading_asset_groups: アセットグループを読み込み中…
+    asset_groups: アセットグループ
+    select_asset_group_for_short_video: 短編動画を作成するアセットグループを選択してください
+    update: 更新
+    create_asset_group: アセットグループを作成
+    no_asset_groups: アセットグループがありません
+    create_asset_group_first: 短編動画を作成するには、まずアセットグループを作成してください
+    name: 名前
+    description: 説明
+    status: ステータス
+    created_at: 作成日
+    no_description: 説明なし
+    published: 公開済み
+    draft: 下書き
+    unknown: 不明
+    asset_groups_count: 件のアセットグループ

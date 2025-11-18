@@ -1,0 +1,25 @@
+includes:
+    - vendor/szepeviktor/phpstan-wordpress/extension.neon
+
+parameters:
+    level: 5
+    paths:
+        - includes/
+
+    parallel:
+        maximumNumberOfProcesses: 1
+
+    ignoreErrors:
+        # Property usage warnings
+        - '#Property.*is never read, only written#'
+        - '#Parameter.*expects string.*given#'
+
+        # Plugin constants that are defined in main plugin file
+        - '#Constant WP_AGENTIC_AI_CMS_.*not found#'
+
+    excludePaths:
+        - tests/
+        - node_modules/
+        - vendor/
+        - build/
+        - coverage/

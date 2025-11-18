@@ -1,0 +1,5 @@
+# English prompts
+prompts:
+  default: Default Prompt
+  article_generation: Article Generation Prompt
+  fact_check: Fact Check Prompt
