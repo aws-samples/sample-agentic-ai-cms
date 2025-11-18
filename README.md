@@ -99,8 +99,8 @@ Transform hours of manual work into minutes of intelligent automation. From inte
 
 ```bash
 # Clone and install
-git clone <repository-url>
-cd wp-aws-ai-flow
+git clone https://github.com/aws-samples/sample-agentic-ai-cms.git
+cd sample-agentic-ai-cms
 make install
 
 # Deploy to AWS

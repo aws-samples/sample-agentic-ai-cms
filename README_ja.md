@@ -106,8 +106,8 @@
 
 ```bash
 # クローンとインストール
-git clone <repository-url>
-cd wp-aws-ai-flow
+git clone https://github.com/aws-samples/sample-agentic-ai-cms.git
+cd sample-agentic-ai-cms
 make install
 
 # AWSにデプロイ
