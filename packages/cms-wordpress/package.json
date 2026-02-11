@@ -82,7 +82,7 @@
     "@wordpress/rich-text": "^7.21.0",
     "ai": "^4.3.13",
     "aws-amplify": "^6.0.0",
-    "axios": "^1.6.7",
+    "axios": "^1.13.5",
     "eslint-plugin-tailwindcss": "^4.0.0-beta.0",
     "i18next": "^24.2.3",
     "i18next-browser-languagedetector": "^8.0.4",
